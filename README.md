@@ -2,10 +2,13 @@
 - 👀 I’m interested in 
   - SharePoint, 
   - MS365, 
-  - Automation, 
+  - Automation,
+  - Pipelines
+  - AzureDev
   - ...
 - 🌱 I’m currently learning 
-  -  Power Automate, 
+  -  Power Automate,
+  -  Power Apps
   -  Power BI, 
   -  [SPfx](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/web-parts/get-started/build-a-hello-world-web-part)
   -  Scrum, 
