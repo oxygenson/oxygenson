@@ -1,20 +1,23 @@
 ## Hi there, I’m Mirko 👋 
 - 👀 I’m interested in 
+  - Copilot
   - SharePoint, 
   - MS365, 
-  - Automation,
+  - Power Platform,
+  - Automations,
   - Pipelines
   - AzureDev
   - ...
 - 🌱 I’m currently learning 
-  -  Power Automate,
-  -  Power Apps
+  -  [Copilot UX components](https://devblogs.microsoft.com/microsoft365dev/copilot-ux-components-are-generally-available-bring-interactive-experiences-into-copilot/)
   -  Power BI, 
   -  [SPfx](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/web-parts/get-started/build-a-hello-world-web-part)
   -  Scrum, 
   -  [MS Buld](https://mybuild.microsoft.com/)
   -  ...
 - 💞️ I’m looking to collaborate on ...
+  - Intranet Portals in SharePoint
+  - Power Platform
 - 📫 How to reach me: @oxygenson
 
 <!---
